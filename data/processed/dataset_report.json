@@ -1,0 +1,41 @@
+{
+  "source_files": 8,
+  "source_rows": 2686901,
+  "training_rows": 199999,
+  "test_rows": 50000,
+  "duplicate_rows_seen_in_chunks": 287684,
+  "missing_values_seen": 7032,
+  "infinite_values_replaced": 0,
+  "class_distribution_source": {
+    "Benign": 2215879,
+    "DDoS": 128024,
+    "PortScan": 130945,
+    "Bot": 1956,
+    "Other": 47,
+    "WebAttack": 2163,
+    "BruteForce": 10251,
+    "DoS": 197636
+  },
+  "class_distribution_training": {
+    "Benign": 164939,
+    "DoS": 14711,
+    "PortScan": 9747,
+    "DDoS": 9529,
+    "BruteForce": 763,
+    "WebAttack": 161,
+    "Bot": 146,
+    "Other": 3
+  },
+  "class_distribution_test": {
+    "Benign": 41235,
+    "DoS": 3678,
+    "PortScan": 2437,
+    "DDoS": 2382,
+    "BruteForce": 191,
+    "WebAttack": 40,
+    "Bot": 36,
+    "Other": 1
+  },
+  "sampling": "Two-pass chunked class-aware sampling; held-out test sampled separately before preprocessing.",
+  "target_column": "label"
+}
